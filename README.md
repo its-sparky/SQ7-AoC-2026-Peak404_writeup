@@ -78,7 +78,7 @@ Custom scripts written for this run:
 | `blue_blind.py` | Batched blind-SQLi oracle + binary search (128 waypoints per 30 s cycle) |
 | `pid_hunt.py` | Fork loop for the `maintctl` PID-reuse race |
 | [`klrace_helper.py`](scripts/klrace_helper.py) | Target-side Key Lock race helper (runs as both engineers) |
-| [`race_orch.py`](scripts/race_orch.py.excerpt.txt) (excerpt) | Orchestrator (SSH, timing, leak/final stages, retries) |
+| [`race_orch.py`](scripts/race_orch.py) | Orchestrator (SSH, timing, leak/final stages, retries) |
 | [`engrun.py`](scripts/engrun.py), `run_beacon.py` | SSH command runner / SUID `beacon-release` wrapper |
 
 ## The mountain: attack surface
