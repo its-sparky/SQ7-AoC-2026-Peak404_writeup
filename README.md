@@ -1,8 +1,8 @@
-# Peak 404 — “Summit Not Found”
+# SQ7: Peak 404 — “Summit Not Found”
 
 > **Private writeup.** Not for publication before around New Year.
 
-**TryHackMe · Cypher Creek · Boot2Root · Hard**
+**TryHackMe Advent of Cyber 2026, Side Quest 7 · Cypher Creek · Boot2Root · Hard**
 
 | | |
 |---|---|
