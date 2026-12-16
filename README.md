@@ -6,7 +6,8 @@
 
 | | |
 |---|---|
-| **Author** | spark.cakes |
+| **Author** | Spark.Cakes |
+| **Series** | Advent of Cyber 2026 Side Quests |
 | **Date** | 15 December 2026 |
 | **Operator host** | Parrot OS |
 | **Play style** | Solo — both the RED and BLUE paths were climbed on one machine |
