@@ -799,4 +799,4 @@ All flag values are redacted above.
 
 ## Series navigation
 
-[← SQ6](https://github.com/its-sparky/SQ6-AoC-2026-The-Matryoshka_writeup)
+[← SQ6](https://github.com/its-sparky/SQ6-AoC-2026-The-Matryoshka_writeup) · [SQ8 →](https://github.com/its-sparky/SQ8-AoC-2026-The-Stream_writeup)
